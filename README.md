@@ -7,6 +7,8 @@ be fed. You are a *wick*, kindled at the last hearth of an old inn and sent out 
   <a href="https://rainman6794.github.io/dusk-inn-play/"><b>▶ Play in your browser</b></a>
   &nbsp;·&nbsp;
   <a href="https://github.com/RainMan6794/dusk-inn-play/releases/latest"><b>⬇ Download for Windows</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/RainMan6794/dusk-inn-play/releases/latest/download/DuskInn-Android.apk"><b>⬇ Android (APK)</b></a>
 </p>
 <p align="center">Free · no account · no ads · English and German</p>
 
@@ -45,6 +47,13 @@ be fed. You are a *wick*, kindled at the last hearth of an old inn and sent out 
 
 Most actions can be rebound in the options. A gamepad works too.
 
+## Controls (phone and tablet)
+
+Hold the device sideways. Put your left thumb anywhere on the left half: a stick appears there; push it all the way to
+sprint. Bottom right: **Strike**, **Guard** (tap to parry, hold to block), **Roll**, and **!** when something is in reach
+(talk, open, rest, lens power). Above them the quick item: tap to use it, hold to switch. Top right: menu and pack.
+Android's back button or gesture (or a quick swipe to the right in a menu) goes back.
+
 ## Known issues
 
 - Needs a browser with **WebGL2** (current Chrome, Edge or Firefox).
@@ -53,6 +62,9 @@ Most actions can be rebound in the options. A gamepad works too.
 - The Windows installer is **not code-signed**, so Windows may warn about an "unknown publisher": click *More info*, then
   *Run anyway*. It installs into your user folder without admin rights, and your saves survive an uninstall. The browser
   version needs no installation.
+- **Android:** the APK is not from the Play Store, so Android asks once to allow installs from your browser (*Install
+  unknown apps*), and Play Protect may ask to scan it. Install a newer APK over the old one: your saves stay. Uninstalling
+  the app deletes its saves (export them first, as above). The app and the browser keep separate saves.
 - On weak graphics chips the light quality lowers itself; you can also pick a lighter preset in the options.
 - Stuck in a wall or a corner? Esc → "Stuck?" frees you.
 - Feedback and bugs: [open an issue](https://github.com/RainMan6794/dusk-inn-play/issues/new) (needs a GitHub account),
