@@ -64,7 +64,8 @@ Android's back button or gesture (or a quick swipe to the right in a menu) goes 
   *Run anyway*. It installs into your user folder without admin rights, and your saves survive an uninstall. The browser
   version needs no installation.
 - **Android:** the APK is not from the Play Store, so Android asks once to allow installs from your browser (*Install
-  unknown apps*), and Play Protect may ask to scan it. Install a newer APK over the old one: your saves stay. Uninstalling
+  unknown apps*), and Play Protect may ask to scan it. The app tells you when a new version is out (title menu: *Check
+  for updates*); install the newer APK over the old one: your saves stay. Uninstalling
   the app deletes its saves (export them first, as above). The app and the browser keep separate saves.
 - On weak graphics chips the light quality lowers itself; you can also pick a lighter preset in the options.
 - Stuck in a wall or a corner? Esc → "Stuck?" frees you.
