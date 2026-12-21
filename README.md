@@ -49,9 +49,10 @@ Most actions can be rebound in the options. A gamepad works too.
 
 ## Controls (phone and tablet)
 
-Hold the device sideways. Put your left thumb anywhere on the left half: a stick appears there; push it all the way to
-sprint. Bottom right: **Strike**, **Guard** (tap to parry, hold to block), **Roll**, and **!** when something is in reach
-(talk, open, rest, lens power). Above them the quick item: tap to use it, hold to switch. Top right: menu and pack.
+Hold the device sideways. Put your left thumb anywhere on the left half: a stick appears there. Bottom right:
+**Strike**, **Guard** (tap to parry, hold to block), **Roll**, and **!** when something is in reach (talk, open, rest,
+lens power). Above them **Run** (tap to sprint, tap again to walk) and the quick item: tap to use it, hold to switch.
+Top right: menu and pack.
 Android's back button or gesture (or a quick swipe to the right in a menu) goes back.
 
 ## Known issues
