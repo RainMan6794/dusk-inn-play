@@ -10,7 +10,7 @@ be fed. You are a *wick*, kindled at the last hearth of an old inn and sent out 
   &nbsp;·&nbsp;
   <a href="https://github.com/RainMan6794/dusk-inn-play/releases/latest/download/DuskInn-Android.apk"><b>⬇ Android (APK)</b></a>
 </p>
-<p align="center">Free · no account · no ads · English and German</p>
+<p align="center">Free · no account · no ads · English and German · about 15 hours or more</p>
 
 ![The inn at dusk](screenshots/01_gasthaus_am_kamin.png)
 
@@ -26,6 +26,7 @@ be fed. You are a *wick*, kindled at the last hearth of an old inn and sent out 
 - A castle, a hospice, a smoking mountain, a quiet bay and the Threshold to where every fire began
 - Home between expeditions: Megan keeps the hearth warm, the garden grows by lantern light, the kitchen cooks
 - Clothes, rings, lenses and three weapons; achievements
+- About 15 hours or more for a full playthrough
 
 ## Controls (mouse and keyboard)
 
